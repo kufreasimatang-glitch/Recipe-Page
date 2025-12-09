@@ -1,0 +1,571 @@
+.body{
+    padding: 0px;
+    margin: 0px;
+}
+.navbar{
+    width: auto;
+    height: 700px;
+    background-color: #203006;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover;
+
+}
+.Lorem{
+    position: relative;
+    right: 160px;
+    top: 340px;
+    color: #fff;
+}
+
+.navbar-container{
+   display: flex; 
+   justify-content: space-between;
+   height: 80px;
+   width: 100%;
+   margin: 0 auto;
+   padding: 20px;
+}
+.head{
+    position: relative;
+    width: 500px;
+    left: 20px;
+}
+
+.navbar-land {
+    color: #fff;
+    display: flex;
+    font-size: 50px;
+    position: relative;
+    left: 60px;
+    top: 40px;
+}
+.input{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    right: 100px;
+    bottom: 100px;
+}
+.img1{
+    position: relative;
+    top: 10px;
+    right: 200px;
+    border-radius: 40px;
+    bottom: 1%;
+}
+.img2{
+    border-radius: 40px;
+    position: relative;
+    top: 10px;
+    right: 190px;
+    bottom: 1%;
+}
+.img3{
+    border-radius: 40px;
+    position: relative;
+    top: 13px;
+    right: 180px;
+    bottom: 1%;
+}
+.Power{
+    height: 800px;
+    background-color: #fff;
+    justify-content: space-between;
+
+}
+.power-container{
+   display: contents; 
+   justify-content: space-between;
+   height: 80px;
+   width: 100%;
+   margin: 0 auto;
+   padding: 20px;
+}
+.power-land{
+    color: black;
+    display: flex;
+    font-size: 50px;
+}
+.posted{
+    font-size: 12px;
+    text-align: center;
+    color: black;
+    position: relative;
+    top: 500px;
+}
+.prince{
+    position: relative;
+    color: black;
+    bottom: 20px;
+}
+.unless{
+    display: flex;
+}
+.second{
+    display: flex;
+    position: relative;
+    left: 750px;
+    bottom: 520px;
+}
+.post{
+   display: flex;
+    position: relative;
+    font-size: 12px;
+    bottom: 130px;
+    left: 1142px;
+    color: black;
+}
+.lor{
+    position: relative;
+    bottom: 60px;
+}
+.food{
+    position: relative;
+    bottom: 560px;
+    left: 730px;
+    font-size: 13px;
+}
+.Fried{
+    position: relative;
+    left: 730px;
+    bottom: 500px;
+}
+.arrow{
+    width: 20px;
+    position: relative;
+    bottom: 480px;
+    left: 72px;
+}
+.read{
+    position: relative;
+    bottom: 550px;
+    left: 2px; 
+
+}
+.name2{
+    position: relative;
+    bottom: 35px;
+    left: 55px;
+}    
+.cloth{
+    border-radius: 10px;
+    position: relative;
+    bottom: 100px;
+    top: 0px;
+    text-align: center;
+}
+.cloth2{
+    position: relative;
+    left: 730px;
+    bottom: 500px;
+    border-radius: 10px; 
+}
+.life{
+    width: 20px;
+    position: relative;
+    left: 770px;
+    top: 209px;
+}
+.name{
+    color: black;
+    position: relative;
+    bottom: 100px;
+    top: 160px;
+    left: 770px;
+}
+.more{
+    width: 10px;
+    font-size: 13px;
+    position: relative;
+    left: 720px;
+    display: flex;
+    top: 130px;
+}
+.elit-2{
+    color: black;
+    position: relative;
+    bottom: 535px;
+    left: 790px;
+    
+}
+.text{
+    position: relative;
+    left: 20px;
+    bottom: 250px;
+}
+
+ .logo{
+    height: 70vh;
+    background-color: rgb(247, 241, 228);
+    position: relative;
+    bottom: 340px;
+ 
+}
+.home{
+    position: relative;
+    right: 0px;
+    top: 0px;
+    color: rgb(127, 114, 114);
+}
+.cover{
+    font-size: 40px;
+    position: relative;
+    bottom: 700%;
+    top: 0px;
+    left: 270px;
+    color: black;
+}
+.flex{
+    width: 600px;
+}
+.africa{
+    width: 780px;
+    height: 100px;
+    position: relative;
+    left: 235px;
+    bottom: 8px;
+
+}
+.vita{
+    width: 140px;
+    height: 100px;
+    position: relative;
+    left: 875px;
+    bottom: 110px;
+    background-color: green;
+}
+
+.spaces{
+    width: auto;
+    height: 800px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover;
+}
+.custom{
+    color: blue;
+    display: flex;
+    font-size: 50px;
+}
+.office{
+    display: flex; 
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.over{
+    color: black;
+    display: flex;
+    position: relative;
+    bottom: 70px;
+    left: 90px;
+}
+.part{
+    color: black;
+    display: flex;
+    font-size: 20px;
+    position: relative;
+    right: 300px;
+    top: 100px;
+}
+.account{
+    /* display: flex; */ 
+     position: relative;
+    color: black;
+    right: 100px;
+    bottom: 900px;
+    top: 200px; 
+}
+.man{
+    color: black;
+    font-size: 20px;
+    position: relative;
+    right: 40px;
+    bottom: 60px;
+}
+.note{
+    position: relative;
+    bottom: 500px;
+    left: 500px;
+  
+}
+.demans{
+    width: 650px;
+    position: relative;
+    right: 200px;
+    bottom: 40px;
+}
+
+.plus{
+    position: relative;
+    bottom: 550px;
+    left: 510px;
+    font-size: 20px;
+
+}
+.check{
+    position: relative;
+    bottom: 600px;
+    right: 100px;
+    font-size: 20px;
+
+}
+
+.place{
+    position: relative;
+    bottom: 630px;
+    right: 100px;
+    border-radius: 10px;
+}
+.plan{
+    position: relative;
+    bottom: 620px;
+    left: 470px;
+    border-radius: 10px;
+}
+
+.growth{
+    font-size: 20px;
+    position: relative;
+    bottom: 670px;
+    left: 540px;
+    border-radius: 10px;  
+}
+.care{
+    font-size: 20px;
+    position: relative;
+    bottom: 730px;
+    right: 60px;
+}
+.link{
+    font-size: 15px;
+    position: relative;
+    bottom: 700px;
+    left: 540px;
+}
+
+.count{
+    font-size: 15px;
+    position: relative;
+    bottom: 790px;
+    right: 100px;
+}
+.hello{
+    font-size: 15px;
+    position: relative;
+    bottom: 770px;
+    right: 60px;
+}
+.total{
+    font-size: 15px;
+    position: relative;
+    bottom: 800px;
+    left: 570px;
+}
+
+.serves{
+    width: auto;
+    height: 600px;
+    background-color: #203006;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover;
+    position: relative;
+    top: 150px;
+   
+}
+.lap{
+    font-weight: 800;
+    font-size: 32px;
+    position: relative;
+    left: 400px;
+    top: 50px;
+    bottom: 1px;
+    color: white;
+}
+
+.month{
+    font-weight: 800;
+    font-size: 32px;
+    color: yellow;
+    position: relative;
+    bottom: 69px;
+    left: 167px;
+}
+.lap-2{
+    border-radius: 40px;
+    position: relative;
+    right: 200px;
+    bottom: 40px;
+}
+
+.icon{
+    font-size: 25px;
+    position: relative;
+    left:290px;
+    top: 140px;
+    color: yellow;
+}
+.icon5{
+    font-size: 23px;
+    background-color: rgb(197, 197, 27);
+    position: relative;
+    left: 400px;
+    bottom: 10px; 
+    color: white;
+    top: 90px;
+}
+.icon4{
+    font-size: 15px;
+    color: white;
+    position: relative;
+    top: 200px;
+    left: 200px;
+}
+
+.icon3{
+    color: white;
+    position: relative;
+    top: 270px;
+    right: 2px;
+}
+
+.water1{
+    background-color: rgb(181, 199, 181);
+    height: 20px;
+    width: 70px;
+    position: relative;
+    right: 500px;
+    top: 400px;
+
+}
+.water2{
+    background-color: rgb(180, 194, 180);
+    width: 70px;
+    height: 20px;
+    position: relative;
+    top: 400px;
+    right: 480px;
+}
+.water3{
+    background-color: rgb(175, 188, 175);
+    width: 70px;
+    height: 20px;
+    position: relative;
+    top: 400px;
+    right: 470px;
+}
+
+.open{
+    width: auto;
+    height: 600px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover; 
+    position: relative;
+    top: 210px;
+}
+.open1{
+    font-size: 40px;
+    position: relative;
+    left: 200px;
+    bottom: 10px;
+}
+.open2{
+    font-size: 40px;
+    color: yellow;
+    position: relative;
+    left: 500px;
+    bottom: 80px;
+}
+.open3{
+    width: 300px;
+    position: relative;
+    right: 140px;
+    bottom: 50px;
+}
+.book{
+    width: auto;
+    height: 370px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover; 
+    position: relative;
+    top: 210px;
+} 
+.book1{
+    font-size: 25px;
+    position: relative;
+    left: 500px;
+    color: #000;
+
+}
+.book2{
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    position: relative;
+    right: 70px;
+}
+.book3{
+  background-color: rgb(175, 188, 175);
+    width: 290px;
+    height: 60px;
+    position: relative;
+    top: 20px;
+    right: 100px;
+}
+.book4{
+     background-color: rgb(34, 128, 34);
+    width: 80px;
+    height: 60px;
+    position: relative;
+    right: 478px;
+    top: 99px; 
+}
+.logic{
+     width: 800px;
+    height: 50vh;
+    background: #fff;
+    position: relative;
+    left: 70px;
+    top: 50px;
+
+}
+.context {
+    font-size: 40px;
+    position: relative;
+    left: 100px;
+    height: 50vh;
+    background: burlywood;
+    color: #000;
+}
+.context2{
+    position: relative;
+    left: 100px;
+    bottom: 30px;
+}
+.context3{
+    position: relative;
+    top: 50px;
+    left: 100px;
+}
+
+.context4{
+    width: auto;
+    height: 500px;
+    background-color: #203006;
+    display: flex;
+    justify-content: space-between;
+    background-size: cover;
+    position: relative;
+    top: 100px;
+}
+
